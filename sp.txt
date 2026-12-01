@@ -1,2 +1,6 @@
 love you
+<<<<<<< HEAD
 prajwal
+=======
+ love you
+>>>>>>> 9cf7bfb (save local changes to sp.txt)
